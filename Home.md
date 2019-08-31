@@ -1,6 +1,6 @@
 # What's the ShuZan Football?
 
-ShuZan Football provide reservation for local football venues.We select the best indoor football venues for our users.Meet all kinds of competition types,include ten-a-side football, five-a-side football.Easy Booking and fast processing.
+Our app provid local soccer venues reservation for users.We select the best indoor soccer venues for our users.Meet all kinds of competition types.Include ten-a-side soccer, five-a-side soccer.Easy booking and fast processing.
 
 #Any Problem?
 
